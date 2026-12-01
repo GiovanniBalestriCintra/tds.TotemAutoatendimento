@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Frm.TotemAutoatendimento/1.0.0": {
+        "dependencies": {
+          "Back.TotemAutoatendimento": "1.0.0"
+        },
+        "runtime": {
+          "Frm.TotemAutoatendimento.dll": {}
+        }
+      },
+      "Back.TotemAutoatendimento/1.0.0": {
+        "runtime": {
+          "Back.TotemAutoatendimento.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Frm.TotemAutoatendimento/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Back.TotemAutoatendimento/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

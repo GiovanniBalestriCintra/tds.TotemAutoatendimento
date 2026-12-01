@@ -1,0 +1,15 @@
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\bin\Debug\net8.0\Back.TotemAutoatendimento.exe
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\bin\Debug\net8.0\Back.TotemAutoatendimento.deps.json
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\bin\Debug\net8.0\Back.TotemAutoatendimento.runtimeconfig.json
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\bin\Debug\net8.0\Back.TotemAutoatendimento.dll
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\bin\Debug\net8.0\Back.TotemAutoatendimento.pdb
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\obj\Debug\net8.0\Back.TotemAutoatendimento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\obj\Debug\net8.0\Back.TotemAutoatendimento.AssemblyInfoInputs.cache
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\obj\Debug\net8.0\Back.TotemAutoatendimento.AssemblyInfo.cs
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\obj\Debug\net8.0\Back.TotemAutoatendimento.csproj.CoreCompileInputs.cache
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\obj\Debug\net8.0\Back.TotemAutoatendimento.dll
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\obj\Debug\net8.0\refint\Back.TotemAutoatendimento.dll
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\obj\Debug\net8.0\Back.TotemAutoatendimento.pdb
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\obj\Debug\net8.0\Back.TotemAutoatendimento.genruntimeconfig.cache
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\obj\Debug\net8.0\ref\Back.TotemAutoatendimento.dll
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\obj\Debug\net8.0\Back.Tot.6A843005.Up2Date
