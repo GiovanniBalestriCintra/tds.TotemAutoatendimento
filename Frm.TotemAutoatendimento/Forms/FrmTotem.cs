@@ -1,8 +1,8 @@
 namespace Frm.TotemAutoatendimento
 {
-    public partial class FrmListarCards : Form
+    public partial class FrmTotem : Form
     {
-        public FrmListarCards()
+        public FrmTotem()
         {
             InitializeComponent();
         }
