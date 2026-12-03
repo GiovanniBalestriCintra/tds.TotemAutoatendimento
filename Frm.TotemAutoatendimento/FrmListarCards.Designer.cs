@@ -1,6 +1,6 @@
 ﻿namespace Frm.TotemAutoatendimento
 {
-    partial class Form1
+    partial class FrmListarCards
     {
         /// <summary>
         ///  Required designer variable.

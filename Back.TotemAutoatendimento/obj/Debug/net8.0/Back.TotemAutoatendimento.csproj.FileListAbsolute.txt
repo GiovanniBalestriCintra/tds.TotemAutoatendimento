@@ -13,3 +13,9 @@ C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\ob
 C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\obj\Debug\net8.0\Back.TotemAutoatendimento.genruntimeconfig.cache
 C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\obj\Debug\net8.0\ref\Back.TotemAutoatendimento.dll
 C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\obj\Debug\net8.0\Back.Tot.6A843005.Up2Date
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\obj\Debug\net8.0\Back.TotemAutoatendimento.csproj.AssemblyReference.cache
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\obj\Debug\net8.0\Back.TotemAutoatendimento.sourcelink.json
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\bin\Debug\net8.0\MySqlConnector.dll
+C:\Users\Giovanni\source\repos\TotemAutoatendimento\Back.TotemAutoatendimento\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll

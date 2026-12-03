@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "jH74rvBXUx8=",
+  "dgSpecHash": "vv0eQS3umM0=",
   "success": true,
   "projectFilePath": "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Frm.TotemAutoatendimento\\Frm.TotemAutoatendimento.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\Giovanni\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.15\\microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\Giovanni\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.15\\microsoft.extensions.logging.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\Giovanni\\.nuget\\packages\\mysqlconnector\\3.0.0\\mysqlconnector.3.0.0.nupkg.sha512",
+    "C:\\Users\\Giovanni\\.nuget\\packages\\system.diagnostics.diagnosticsource\\10.0.15\\system.diagnostics.diagnosticsource.10.0.15.nupkg.sha512"
+  ],
   "logs": []
 }
