@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Frm.TotemAutoatendimento\\Frm.TotemAutoatendimento.csproj": {}
+    "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Frm.TotemAutoatendimento\\Frm.TotemAutoatendimento.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj": {
+    "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj",
+        "projectUniqueName": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj",
         "projectName": "Back.TotemAutoatendimento",
-        "projectPath": "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj",
+        "projectPath": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj",
         "packagesPath": "C:\\Users\\Giovanni\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Back.TotemAutoatendimento\\obj\\",
+        "outputPath": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Back.TotemAutoatendimento\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Giovanni\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -73,14 +73,14 @@
         }
       }
     },
-    "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Frm.TotemAutoatendimento\\Frm.TotemAutoatendimento.csproj": {
+    "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Frm.TotemAutoatendimento\\Frm.TotemAutoatendimento.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Frm.TotemAutoatendimento\\Frm.TotemAutoatendimento.csproj",
+        "projectUniqueName": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Frm.TotemAutoatendimento\\Frm.TotemAutoatendimento.csproj",
         "projectName": "Frm.TotemAutoatendimento",
-        "projectPath": "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Frm.TotemAutoatendimento\\Frm.TotemAutoatendimento.csproj",
+        "projectPath": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Frm.TotemAutoatendimento\\Frm.TotemAutoatendimento.csproj",
         "packagesPath": "C:\\Users\\Giovanni\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Frm.TotemAutoatendimento\\obj\\",
+        "outputPath": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Frm.TotemAutoatendimento\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Giovanni\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -98,8 +98,8 @@
             "framework": "net8.0-windows7.0",
             "targetAlias": "net8.0-windows",
             "projectReferences": {
-              "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj": {
-                "projectPath": "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj"
+              "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj": {
+                "projectPath": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj"
               }
             }
           }
@@ -120,6 +120,12 @@
         "net8.0-windows": {
           "framework": "net8.0-windows7.0",
           "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "ReaLTaiizor": {
+              "target": "Package",
+              "version": "[3.8.2.1, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

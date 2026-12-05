@@ -56,6 +56,22 @@
           }
         }
       },
+      "ReaLTaiizor/3.8.2.1": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0-windows7.0/ReaLTaiizor.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/ReaLTaiizor.dll": {
+            "related": ".xml"
+          }
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      },
       "System.Diagnostics.DiagnosticSource/10.0.15": {
         "type": "package",
         "compile": {
@@ -220,6 +236,38 @@
         "mysqlconnector.nuspec"
       ]
     },
+    "ReaLTaiizor/3.8.2.1": {
+      "sha512": "RNrX7/YruPJfVIfWD0x9EIPmvPH5Mawf7lZbbFuQHhqp3Lo8oO+FNXvVT9JgDu+U/dgeM09ZOdo6SZQrQ16pdQ==",
+      "type": "package",
+      "path": "realtaiizor/3.8.2.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE",
+        "README.MD",
+        "Taiizor.png",
+        "lib/net10.0-windows7.0/ReaLTaiizor.dll",
+        "lib/net10.0-windows7.0/ReaLTaiizor.xml",
+        "lib/net11.0-windows7.0/ReaLTaiizor.dll",
+        "lib/net11.0-windows7.0/ReaLTaiizor.xml",
+        "lib/net48/ReaLTaiizor.dll",
+        "lib/net48/ReaLTaiizor.xml",
+        "lib/net481/ReaLTaiizor.dll",
+        "lib/net481/ReaLTaiizor.xml",
+        "lib/net6.0-windows7.0/ReaLTaiizor.dll",
+        "lib/net6.0-windows7.0/ReaLTaiizor.xml",
+        "lib/net7.0-windows7.0/ReaLTaiizor.dll",
+        "lib/net7.0-windows7.0/ReaLTaiizor.xml",
+        "lib/net8.0-windows7.0/ReaLTaiizor.dll",
+        "lib/net8.0-windows7.0/ReaLTaiizor.xml",
+        "lib/net9.0-windows7.0/ReaLTaiizor.dll",
+        "lib/net9.0-windows7.0/ReaLTaiizor.xml",
+        "lib/netcoreapp3.1/ReaLTaiizor.dll",
+        "lib/netcoreapp3.1/ReaLTaiizor.xml",
+        "realtaiizor.3.8.2.1.nupkg.sha512",
+        "realtaiizor.nuspec"
+      ]
+    },
     "System.Diagnostics.DiagnosticSource/10.0.15": {
       "sha512": "FiaK64a1hYTWYZTxr98yieZxO6aBujVr2SGuYQURv0AKzz0bsIENYTm8On/s70Llp+JXzgtW8jg6kf59zDZwuw==",
       "type": "package",
@@ -256,7 +304,8 @@
   },
   "projectFileDependencyGroups": {
     "net8.0-windows": [
-      "Back.TotemAutoatendimento >= 1.0.0"
+      "Back.TotemAutoatendimento >= 1.0.0",
+      "ReaLTaiizor >= 3.8.2.1"
     ]
   },
   "packageFolders": {
@@ -265,11 +314,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Frm.TotemAutoatendimento\\Frm.TotemAutoatendimento.csproj",
+      "projectUniqueName": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Frm.TotemAutoatendimento\\Frm.TotemAutoatendimento.csproj",
       "projectName": "Frm.TotemAutoatendimento",
-      "projectPath": "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Frm.TotemAutoatendimento\\Frm.TotemAutoatendimento.csproj",
+      "projectPath": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Frm.TotemAutoatendimento\\Frm.TotemAutoatendimento.csproj",
       "packagesPath": "C:\\Users\\Giovanni\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Frm.TotemAutoatendimento\\obj\\",
+      "outputPath": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Frm.TotemAutoatendimento\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Giovanni\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -287,8 +336,8 @@
           "framework": "net8.0-windows7.0",
           "targetAlias": "net8.0-windows",
           "projectReferences": {
-            "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj": {
-              "projectPath": "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj"
+            "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj": {
+              "projectPath": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj"
             }
           }
         }
@@ -309,6 +358,12 @@
       "net8.0-windows": {
         "framework": "net8.0-windows7.0",
         "targetAlias": "net8.0-windows",
+        "dependencies": {
+          "ReaLTaiizor": {
+            "target": "Package",
+            "version": "[3.8.2.1, )"
+          }
+        },
         "imports": [
           "net461",
           "net462",

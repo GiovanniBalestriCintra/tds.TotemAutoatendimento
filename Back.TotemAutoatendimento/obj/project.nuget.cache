@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "XB59f+WT3VY=",
+  "dgSpecHash": "OVdhjBoZYJU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj",
+  "projectFilePath": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Giovanni\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.15\\microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512",
     "C:\\Users\\Giovanni\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.15\\microsoft.extensions.logging.abstractions.10.0.15.nupkg.sha512",

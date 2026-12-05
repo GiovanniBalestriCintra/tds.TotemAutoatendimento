@@ -1,3 +1,5 @@
+using Frm.TotemAutoatendimento.Forms;
+
 namespace Frm.TotemAutoatendimento
 {
     internal static class Program
@@ -11,7 +13,7 @@ namespace Frm.TotemAutoatendimento
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
-            Application.Run(new FrmTotem());
+            Application.Run(new FrmTelaInicial());
         }
     }
 }

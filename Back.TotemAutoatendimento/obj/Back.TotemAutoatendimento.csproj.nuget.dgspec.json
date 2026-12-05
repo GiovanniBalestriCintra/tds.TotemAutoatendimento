@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj": {}
+    "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj": {
+    "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj",
+        "projectUniqueName": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj",
         "projectName": "Back.TotemAutoatendimento",
-        "projectPath": "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj",
+        "projectPath": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj",
         "packagesPath": "C:\\Users\\Giovanni\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Giovanni\\source\\repos\\TotemAutoatendimento\\Back.TotemAutoatendimento\\obj\\",
+        "outputPath": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Back.TotemAutoatendimento\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Giovanni\\AppData\\Roaming\\NuGet\\NuGet.Config",
