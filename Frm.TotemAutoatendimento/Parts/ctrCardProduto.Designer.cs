@@ -62,7 +62,7 @@
             lblNome.Size = new Size(229, 33);
             lblNome.TabIndex = 1;
             lblNome.Text = "Nome";
-            lblNome.TextAlign = ContentAlignment.MiddleCenter;
+            lblNome.TextAlign = ContentAlignment.MiddleLeft;
             // 
             // lblDescricao
             // 
@@ -71,22 +71,21 @@
             lblDescricao.ForeColor = Color.FromArgb(64, 64, 64);
             lblDescricao.Location = new Point(196, 45);
             lblDescricao.Name = "lblDescricao";
-            lblDescricao.Size = new Size(229, 68);
+            lblDescricao.Size = new Size(339, 57);
             lblDescricao.TabIndex = 1;
             lblDescricao.Text = "Descricao";
-            lblDescricao.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // lblPreco
             // 
             lblPreco.BackColor = Color.Transparent;
-            lblPreco.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblPreco.ForeColor = Color.FromArgb(64, 64, 64);
-            lblPreco.Location = new Point(196, 113);
+            lblPreco.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblPreco.ForeColor = Color.ForestGreen;
+            lblPreco.Location = new Point(196, 102);
             lblPreco.Name = "lblPreco";
-            lblPreco.Size = new Size(229, 33);
+            lblPreco.Size = new Size(229, 44);
             lblPreco.TabIndex = 1;
             lblPreco.Text = "Preco";
-            lblPreco.TextAlign = ContentAlignment.MiddleCenter;
+            lblPreco.TextAlign = ContentAlignment.MiddleLeft;
             // 
             // btnSubtrair
             // 
@@ -135,10 +134,10 @@
             btnAdicionarProd.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnAdicionarProd.HoverTextColor = Color.FromArgb(48, 49, 51);
             btnAdicionarProd.InfoColor = Color.FromArgb(144, 147, 153);
-            btnAdicionarProd.Location = new Point(327, 163);
+            btnAdicionarProd.Location = new Point(446, 158);
             btnAdicionarProd.Name = "btnAdicionarProd";
             btnAdicionarProd.PrimaryColor = Color.FromArgb(192, 0, 0);
-            btnAdicionarProd.Size = new Size(98, 23);
+            btnAdicionarProd.Size = new Size(104, 28);
             btnAdicionarProd.SuccessColor = Color.FromArgb(103, 194, 58);
             btnAdicionarProd.TabIndex = 2;
             btnAdicionarProd.Text = "Adicionar";
@@ -170,7 +169,7 @@
             Controls.Add(lblNome);
             Controls.Add(picProduto);
             Name = "ctrCardProduto";
-            Size = new Size(445, 193);
+            Size = new Size(553, 193);
             ((System.ComponentModel.ISupportInitialize)picProduto).EndInit();
             ResumeLayout(false);
         }
