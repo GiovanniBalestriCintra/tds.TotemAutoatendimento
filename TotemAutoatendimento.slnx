@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Back.TotemAutoatendimento/Back.TotemAutoatendimento.csproj" />
+  <Project Path="Frm.TotemAutoatendimento/Frm.TotemAutoatendimento.csproj" />
+</Solution>

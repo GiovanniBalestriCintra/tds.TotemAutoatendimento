@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "YXsaDb1bChk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Frm.TotemAutoatendimento\\Frm.TotemAutoatendimento.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Giovanni\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.15\\microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\Giovanni\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.15\\microsoft.extensions.logging.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\Giovanni\\.nuget\\packages\\mysqlconnector\\3.0.0\\mysqlconnector.3.0.0.nupkg.sha512",
+    "C:\\Users\\Giovanni\\.nuget\\packages\\realtaiizor\\3.8.2.1\\realtaiizor.3.8.2.1.nupkg.sha512",
+    "C:\\Users\\Giovanni\\.nuget\\packages\\system.diagnostics.diagnosticsource\\10.0.15\\system.diagnostics.diagnosticsource.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}
