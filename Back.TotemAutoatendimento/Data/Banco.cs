@@ -1,4 +1,5 @@
-﻿using MySqlConnector;
+﻿using Back.TotemAutoatendimento.Models;
+using MySqlConnector;
 using System;
 using System.Collections.Generic;
 using System.Data;
@@ -133,5 +134,69 @@ namespace Back.TotemAutoatendimento.Data
             }
 
         }
+
+
+        /// <summary>
+        /// Salva o pedido e seus itens em uma única transação.
+        /// Retorna o Id do pedido gerado ou -1 em caso de erro.
+        /// </summary>
+        public static int SalvarPedido(List<ItemCarrinho> itens, decimal total)
+        {
+            using (var conexao = new MySqlConnection(stringDeConexao))
+            {
+                try
+                {
+                    conexao.Open();
+
+                    // Se algo falhar antes do Commit, a transação é desfeita sozinha
+                    using (var transacao = conexao.BeginTransaction())
+                    {
+                        int idPedido;
+
+                        // Insere o pedido e recupera o Id gerado
+                        using (var cmdPedido = new MySqlCommand(@"
+                    INSERT INTO Pedidos (DataPedido, Total)
+                    VALUES (@DataPedido, @Total);
+                    SELECT LAST_INSERT_ID();", conexao, transacao))
+                        {
+                            cmdPedido.Parameters.AddWithValue("@DataPedido", DateTime.Now);
+                            cmdPedido.Parameters.AddWithValue("@Total", total);
+
+                            idPedido = Convert.ToInt32(cmdPedido.ExecuteScalar());
+                        }
+
+                        // Insere cada item do carrinho ligado ao pedido
+                        foreach (ItemCarrinho item in itens)
+                        {
+                            using (var cmdItem = new MySqlCommand(@"
+                        INSERT INTO ItensPedido
+                            (PedidoId, ProdutoId, Quantidade, PrecoUnitario)
+                        VALUES
+                            (@PedidoId, @ProdutoId, @Quantidade, @PrecoUnitario);",
+                                conexao, transacao))
+                            {
+                                cmdItem.Parameters.AddWithValue("@PedidoId", idPedido);
+                                cmdItem.Parameters.AddWithValue("@ProdutoId", item.Produto.IdProduto);
+                                cmdItem.Parameters.AddWithValue("@Quantidade", item.Quantidade);
+                                cmdItem.Parameters.AddWithValue("@PrecoUnitario", item.Produto.Preco);
+
+                                cmdItem.ExecuteNonQuery();
+                            }
+                        }
+
+                        // Confirma tudo de uma vez
+                        transacao.Commit();
+
+                        return idPedido;
+                    }
+                }
+                catch (MySqlException ex)
+                {
+                    Console.WriteLine($"Erro ao salvar pedido: {ex.Message}");
+                    return -1;
+                }
+            }
+        }
+
     }
 }

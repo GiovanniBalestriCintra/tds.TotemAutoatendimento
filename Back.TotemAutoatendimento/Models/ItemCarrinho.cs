@@ -9,13 +9,16 @@ namespace Back.TotemAutoatendimento.Models
 {
     public class ItemCarrinho
     {
-
+        // Produto associado ao item do carrinho
         private Produto _produto;
+
+        // Quantidade escolhida pelo cliente
         private int _quantidade;
-        private decimal _subTotal;
 
         public Produto Produto { get => _produto; set => _produto = value; }
         public int Quantidade { get => _quantidade; set => _quantidade = value; }
+
+        // Calcula o valor total desse item
         public decimal SubTotal { get => _produto.Preco * _quantidade; }
 
     }

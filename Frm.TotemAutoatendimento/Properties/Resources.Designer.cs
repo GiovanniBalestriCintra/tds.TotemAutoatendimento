@@ -103,9 +103,29 @@ namespace Frm.TotemAutoatendimento.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap icoCancel {
+            get {
+                object obj = ResourceManager.GetObject("icoCancel", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap logoAutoatendimento {
             get {
                 object obj = ResourceManager.GetObject("logoAutoatendimento", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap logoAutoatendimentoInicial {
+            get {
+                object obj = ResourceManager.GetObject("logoAutoatendimentoInicial", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

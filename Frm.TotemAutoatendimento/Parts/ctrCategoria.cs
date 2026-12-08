@@ -55,6 +55,9 @@ namespace Frm.TotemAutoatendimento.Parts
         public ctrCategoria()
         {
             InitializeComponent();
+
+            this.BackColor = Color.White;
+
             ArredondarBordas();
 
             tamanhoOriginal = this.Size;
@@ -78,7 +81,7 @@ namespace Frm.TotemAutoatendimento.Parts
         }
 
 
-        private void ctrCategoria_MouseEnter(object sender, EventArgs e)
+        private void ctrCategoria_MouseEnter(object? sender, EventArgs e)
         {
             Cursor = Cursors.Hand;
 
@@ -91,7 +94,7 @@ namespace Frm.TotemAutoatendimento.Parts
             lblCategoria.ForeColor = Color.FromArgb(220, 38, 38);
         }
 
-        private void ctrCategoria_MouseLeave(object sender, EventArgs e)
+        private void ctrCategoria_MouseLeave(object? sender, EventArgs e)
         {
             this.BackColor = Color.White;
 
@@ -122,7 +125,7 @@ namespace Frm.TotemAutoatendimento.Parts
         // Evento disparado quando uma categoria é clicada
         public event EventHandler CategoriaSelecionada;
 
-        private void ctrCategoria_Click(object sender, EventArgs e)
+        private void ctrCategoria_Click(object? sender, EventArgs e)
         {
             CategoriaSelecionada?.Invoke(this, EventArgs.Empty);
         }

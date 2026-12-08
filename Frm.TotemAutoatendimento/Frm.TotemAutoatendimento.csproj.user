@@ -13,5 +13,8 @@
     <Compile Update="Parts\ctrCategoria.cs">
       <SubType>UserControl</SubType>
     </Compile>
+    <Compile Update="Parts\ctrItensCarrinho.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
   </ItemGroup>
 </Project>

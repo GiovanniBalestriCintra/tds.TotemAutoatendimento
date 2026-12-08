@@ -1,20 +1,22 @@
 ﻿using Back.TotemAutoatendimento.Data;
+using Back.TotemAutoatendimento.Models;
 using Frm.TotemAutoatendimento.Parts;
 using MySqlConnector;
 using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
 using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using System.Drawing.Drawing2D;
+using System.IO;
 using System.Windows.Forms;
+using System.Collections.Generic;
+using System.Linq; // vai ser usado na lógica do carrinho abaixo
 
 namespace Frm.TotemAutoatendimento.Forms
 {
     public partial class FrmPrincipal : Form
     {
+        private List<ItemCarrinho> _carrinho = new List<ItemCarrinho>();
+
+
         public FrmPrincipal()
         {
             InitializeComponent();
@@ -22,10 +24,19 @@ namespace Frm.TotemAutoatendimento.Forms
 
         private void frmCategorias_Load(object sender, EventArgs e)
         {
+            // Carrega as categorias disponíveis
             AdicionarCategorias();
+
+            // Aplica os cantos arredondados dos painéis principais
+            ArredondarPanel(flpCategorias);
+            ArredondarPanel(flpProdutos);
+            ArredondarPanel(pnlPerfumariaCategoria);
+            ArredondarPanel(flpCarrinho);
+
+            AtualizarCarrinho();
+
+
         }
-
-
 
         private void AdicionarCategorias()
         {
@@ -62,22 +73,26 @@ namespace Frm.TotemAutoatendimento.Forms
             flpCategorias.Controls.Add(sobremesa);
         }
 
-
         private void CategoriaSelecionada(object sender, EventArgs e)
         {
+            // Recupera a categoria clicada
             ctrCategoria categoria = (ctrCategoria)sender;
 
+            // Atualiza os produtos exibidos
             CarregarProdutos(categoria.IdCategoria);
         }
 
         private void CarregarProdutos(int idCategoria)
         {
+            // Limpa os cards exibidos anteriormente
             flpProdutos.Controls.Clear();
 
             MySqlCommand command = new MySqlCommand();
 
+            // Busca apenas os produtos da categoria selecionada
             command.CommandText = @"
-        SELECT Nome,
+        SELECT Id,
+               Nome,
                Descricao,
                Preco,
                Imagem
@@ -90,6 +105,7 @@ namespace Frm.TotemAutoatendimento.Forms
 
             using (var reader = Banco.ExecutarConsulta(command))
             {
+                // Cria um card para cada produto retornado
                 while (reader.Read())
                 {
                     ctrCardProduto card = new ctrCardProduto();
@@ -98,24 +114,165 @@ namespace Frm.TotemAutoatendimento.Forms
                     card.Descricao = reader["Descricao"].ToString();
                     card.Preco = Convert.ToDecimal(reader["Preco"]);
 
+                    // Guarda o produto no card para usar no carrinho
+                    card.Produto = new Produto
+                    {
+                        IdProduto = Convert.ToInt32(reader["Id"]),
+                        Nome = card.NomeProduto,
+                        Preco = card.Preco,
+                        Imagem = reader["Imagem"].ToString()
+                    };
+
+                    // Avisa o form quando o cliente clicar em adicionar
+                    card.ProdutoAdicionado += Card_ProdutoAdicionado;
+
+                    // Monta o caminho da imagem salvo no banco
                     string caminhoImagem =
-                    reader["Imagem"].ToString();
+                        reader["Imagem"].ToString();
 
                     string caminhoCompleto =
                         Path.Combine(
                             Application.StartupPath,
                             caminhoImagem);
 
+                    // Carrega a imagem somente se ela existir
                     if (File.Exists(caminhoCompleto))
                     {
                         card.ImagemProduto =
                             Image.FromFile(caminhoCompleto);
                     }
 
+                    // Adiciona o card na área de produtos
                     flpProdutos.Controls.Add(card);
-
                 }
             }
+        }
+
+        private void Card_ProdutoAdicionado(object sender, EventArgs e)
+        {
+            ctrCardProduto card = (ctrCardProduto)sender;
+
+            // Procura se o produto já está no carrinho
+            ItemCarrinho? item = _carrinho
+                .FirstOrDefault(i => i.Produto.IdProduto == card.Produto.IdProduto);
+
+            if (item == null)
+            {
+                // Produto novo: cria um item no carrinho
+                _carrinho.Add(new ItemCarrinho
+                {
+                    Produto = card.Produto,
+                    Quantidade = card.Quantidade
+                });
+            }
+            else
+            {
+                // Produto repetido: soma a quantidade
+                item.Quantidade += card.Quantidade;
+            }
+
+            AtualizarCarrinho();
+        }
+
+        private void AtualizarCarrinho()
+        {
+            flpCarrinho.Controls.Clear();
+
+            decimal total = 0;
+
+            foreach (ItemCarrinho item in _carrinho)
+            {
+                ctrItensCarrinho linha = new ctrItensCarrinho();
+                linha.Preencher(item);
+
+                linha.Aumentar += (s, e) =>
+                {
+                    item.Quantidade++;
+                    AtualizarCarrinho();
+                };
+
+                linha.Diminuir += (s, e) =>
+                {
+                    if (item.Quantidade > 1)
+                        item.Quantidade--;
+                    AtualizarCarrinho();
+                };
+
+                linha.Remover += (s, e) =>
+                {
+                    _carrinho.Remove(item);
+                    AtualizarCarrinho();
+                };
+
+                flpCarrinho.Controls.Add(linha);
+
+                total += item.SubTotal;
+            }
+
+            lblTotal.Text = $"Total: R$ {total:N2}";
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        private void ArredondarPanel(Panel panel)
+        {
+            GraphicsPath path = new GraphicsPath();
+
+            int raio = 20;
+
+            path.AddArc(0, 0, raio, raio, 180, 90);
+            path.AddArc(panel.Width - raio, 0, raio, raio, 270, 90);
+            path.AddArc(panel.Width - raio, panel.Height - raio, raio, raio, 0, 90);
+            path.AddArc(0, panel.Height - raio, raio, raio, 90, 90);
+
+            path.CloseFigure();
+
+            panel.Region = new Region(path);
+        }
+
+        private void btnVoltar_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        private void btnFinalizar_Click(object sender, EventArgs e)
+        {
+            // Não deixa finalizar com o carrinho vazio
+            if (_carrinho.Count == 0)
+            {
+                MessageBox.Show("Adicione pelo menos um item ao carrinho.");
+                return;
+            }
+
+            decimal total = _carrinho.Sum(i => i.SubTotal);
+
+            int idPedido = Banco.SalvarPedido(_carrinho, total);
+
+            if (idPedido <= 0)
+            {
+                MessageBox.Show("Não foi possível salvar o pedido. Tente novamente.");
+                return;
+            }
+
+            MessageBox.Show($"Pedido nº {idPedido} realizado com sucesso!");
+
+            // Limpa o carrinho para o próximo cliente
+            _carrinho.Clear();
+            AtualizarCarrinho();
         }
 
     }

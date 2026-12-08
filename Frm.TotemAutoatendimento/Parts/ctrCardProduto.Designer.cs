@@ -32,10 +32,10 @@
             lblNome = new ReaLTaiizor.Controls.HeaderLabel();
             lblDescricao = new ReaLTaiizor.Controls.HeaderLabel();
             lblPreco = new ReaLTaiizor.Controls.HeaderLabel();
-            btnSubtrair = new ReaLTaiizor.Controls.HopeRoundButton();
-            btnAdicionar = new ReaLTaiizor.Controls.HopeRoundButton();
+            btnMais = new ReaLTaiizor.Controls.HopeRoundButton();
             btnAdicionarProd = new ReaLTaiizor.Controls.HopeRoundButton();
             lblQuantidade = new ReaLTaiizor.Controls.HeaderLabel();
+            btnMenos = new ReaLTaiizor.Controls.HopeRoundButton();
             ((System.ComponentModel.ISupportInitialize)picProduto).BeginInit();
             SuspendLayout();
             // 
@@ -71,7 +71,7 @@
             lblDescricao.ForeColor = Color.FromArgb(64, 64, 64);
             lblDescricao.Location = new Point(196, 45);
             lblDescricao.Name = "lblDescricao";
-            lblDescricao.Size = new Size(339, 57);
+            lblDescricao.Size = new Size(211, 57);
             lblDescricao.TabIndex = 1;
             lblDescricao.Text = "Descricao";
             // 
@@ -87,43 +87,25 @@
             lblPreco.Text = "Preco";
             lblPreco.TextAlign = ContentAlignment.MiddleLeft;
             // 
-            // btnSubtrair
+            // btnMais
             // 
-            btnSubtrair.BorderColor = Color.FromArgb(220, 223, 230);
-            btnSubtrair.ButtonType = ReaLTaiizor.Util.HopeButtonType.Primary;
-            btnSubtrair.DangerColor = Color.FromArgb(245, 108, 108);
-            btnSubtrair.DefaultColor = Color.FromArgb(255, 255, 255);
-            btnSubtrair.Font = new Font("Segoe UI Semibold", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnSubtrair.HoverTextColor = Color.FromArgb(48, 49, 51);
-            btnSubtrair.InfoColor = Color.FromArgb(144, 147, 153);
-            btnSubtrair.Location = new Point(201, 158);
-            btnSubtrair.Name = "btnSubtrair";
-            btnSubtrair.PrimaryColor = Color.FromArgb(192, 0, 0);
-            btnSubtrair.Size = new Size(28, 28);
-            btnSubtrair.SuccessColor = Color.FromArgb(103, 194, 58);
-            btnSubtrair.TabIndex = 2;
-            btnSubtrair.Text = "-";
-            btnSubtrair.TextColor = Color.White;
-            btnSubtrair.WarningColor = Color.FromArgb(230, 162, 60);
-            // 
-            // btnAdicionar
-            // 
-            btnAdicionar.BorderColor = Color.FromArgb(220, 223, 230);
-            btnAdicionar.ButtonType = ReaLTaiizor.Util.HopeButtonType.Primary;
-            btnAdicionar.DangerColor = Color.FromArgb(245, 108, 108);
-            btnAdicionar.DefaultColor = Color.FromArgb(255, 255, 255);
-            btnAdicionar.Font = new Font("Segoe UI Semibold", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnAdicionar.HoverTextColor = Color.FromArgb(48, 49, 51);
-            btnAdicionar.InfoColor = Color.FromArgb(144, 147, 153);
-            btnAdicionar.Location = new Point(295, 158);
-            btnAdicionar.Name = "btnAdicionar";
-            btnAdicionar.PrimaryColor = Color.FromArgb(192, 0, 0);
-            btnAdicionar.Size = new Size(28, 28);
-            btnAdicionar.SuccessColor = Color.FromArgb(103, 194, 58);
-            btnAdicionar.TabIndex = 2;
-            btnAdicionar.Text = "+";
-            btnAdicionar.TextColor = Color.White;
-            btnAdicionar.WarningColor = Color.FromArgb(230, 162, 60);
+            btnMais.BorderColor = Color.FromArgb(220, 223, 230);
+            btnMais.ButtonType = ReaLTaiizor.Util.HopeButtonType.Primary;
+            btnMais.DangerColor = Color.FromArgb(245, 108, 108);
+            btnMais.DefaultColor = Color.FromArgb(255, 255, 255);
+            btnMais.Font = new Font("Segoe UI Semibold", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnMais.HoverTextColor = Color.FromArgb(48, 49, 51);
+            btnMais.InfoColor = Color.FromArgb(144, 147, 153);
+            btnMais.Location = new Point(281, 158);
+            btnMais.Name = "btnMais";
+            btnMais.PrimaryColor = Color.FromArgb(192, 0, 0);
+            btnMais.Size = new Size(28, 28);
+            btnMais.SuccessColor = Color.FromArgb(103, 194, 58);
+            btnMais.TabIndex = 2;
+            btnMais.Text = "+";
+            btnMais.TextColor = Color.White;
+            btnMais.WarningColor = Color.FromArgb(230, 162, 60);
+            btnMais.Click += btnMais_Click;
             // 
             // btnAdicionarProd
             // 
@@ -134,7 +116,7 @@
             btnAdicionarProd.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnAdicionarProd.HoverTextColor = Color.FromArgb(48, 49, 51);
             btnAdicionarProd.InfoColor = Color.FromArgb(144, 147, 153);
-            btnAdicionarProd.Location = new Point(446, 158);
+            btnAdicionarProd.Location = new Point(340, 158);
             btnAdicionarProd.Name = "btnAdicionarProd";
             btnAdicionarProd.PrimaryColor = Color.FromArgb(192, 0, 0);
             btnAdicionarProd.Size = new Size(104, 28);
@@ -143,6 +125,7 @@
             btnAdicionarProd.Text = "Adicionar";
             btnAdicionarProd.TextColor = Color.White;
             btnAdicionarProd.WarningColor = Color.FromArgb(230, 162, 60);
+            btnAdicionarProd.Click += btnAdicionarProd_Click;
             // 
             // lblQuantidade
             // 
@@ -151,10 +134,30 @@
             lblQuantidade.ForeColor = Color.FromArgb(64, 64, 64);
             lblQuantidade.Location = new Point(235, 156);
             lblQuantidade.Name = "lblQuantidade";
-            lblQuantidade.Size = new Size(54, 33);
+            lblQuantidade.Size = new Size(40, 33);
             lblQuantidade.TabIndex = 1;
             lblQuantidade.Text = "1";
             lblQuantidade.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // btnMenos
+            // 
+            btnMenos.BorderColor = Color.FromArgb(220, 223, 230);
+            btnMenos.ButtonType = ReaLTaiizor.Util.HopeButtonType.Primary;
+            btnMenos.DangerColor = Color.FromArgb(245, 108, 108);
+            btnMenos.DefaultColor = Color.FromArgb(255, 255, 255);
+            btnMenos.Font = new Font("Segoe UI Semibold", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnMenos.HoverTextColor = Color.FromArgb(48, 49, 51);
+            btnMenos.InfoColor = Color.FromArgb(144, 147, 153);
+            btnMenos.Location = new Point(201, 156);
+            btnMenos.Name = "btnMenos";
+            btnMenos.PrimaryColor = Color.FromArgb(192, 0, 0);
+            btnMenos.Size = new Size(28, 28);
+            btnMenos.SuccessColor = Color.FromArgb(103, 194, 58);
+            btnMenos.TabIndex = 2;
+            btnMenos.Text = "-";
+            btnMenos.TextColor = Color.White;
+            btnMenos.WarningColor = Color.FromArgb(230, 162, 60);
+            btnMenos.Click += btnMenos_Click;
             // 
             // ctrCardProduto
             // 
@@ -162,15 +165,15 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.Control;
             Controls.Add(btnAdicionarProd);
-            Controls.Add(btnAdicionar);
-            Controls.Add(btnSubtrair);
+            Controls.Add(btnMenos);
+            Controls.Add(btnMais);
             Controls.Add(lblQuantidade);
             Controls.Add(lblPreco);
             Controls.Add(lblDescricao);
             Controls.Add(lblNome);
             Controls.Add(picProduto);
             Name = "ctrCardProduto";
-            Size = new Size(553, 193);
+            Size = new Size(456, 193);
             ((System.ComponentModel.ISupportInitialize)picProduto).EndInit();
             ResumeLayout(false);
         }
@@ -183,8 +186,9 @@
         private ReaLTaiizor.Controls.HeaderLabel lblPreco;
         private ReaLTaiizor.Controls.HopeRoundButton hopeRoundButton1;
         private ReaLTaiizor.Controls.HopeRoundButton btnSubtrair;
-        private ReaLTaiizor.Controls.HopeRoundButton btnAdicionar;
+        private ReaLTaiizor.Controls.HopeRoundButton btnMais;
         private ReaLTaiizor.Controls.HopeRoundButton btnAdicionarProd;
         private ReaLTaiizor.Controls.HeaderLabel lblQuantidade;
+        private ReaLTaiizor.Controls.HopeRoundButton btnMenos;
     }
 }

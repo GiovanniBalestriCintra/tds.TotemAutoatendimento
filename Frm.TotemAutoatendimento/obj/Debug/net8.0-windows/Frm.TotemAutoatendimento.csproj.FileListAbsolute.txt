@@ -72,3 +72,4 @@ C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento
 C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\bin\Debug\net8.0-windows\img\milk-shake-chocolate.png
 C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\bin\Debug\net8.0-windows\img\torta-holandesa.png
 C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\obj\Debug\net8.0-windows\Frm.TotemAutoatendimento.Forms.FrmPrincipal.resources
+C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\obj\Debug\net8.0-windows\Frm.TotemAutoatendimento.Parts.ctrItensCarrinho.resources
