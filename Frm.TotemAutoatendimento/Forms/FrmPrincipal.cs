@@ -13,9 +13,9 @@ using System.Windows.Forms;
 
 namespace Frm.TotemAutoatendimento.Forms
 {
-    public partial class frmCategorias : Form
+    public partial class FrmPrincipal : Form
     {
-        public frmCategorias()
+        public FrmPrincipal()
         {
             InitializeComponent();
         }
@@ -99,7 +99,7 @@ namespace Frm.TotemAutoatendimento.Forms
                     card.Preco = Convert.ToDecimal(reader["Preco"]);
 
                     string caminhoImagem =
-    reader["Imagem"].ToString();
+                    reader["Imagem"].ToString();
 
                     string caminhoCompleto =
                         Path.Combine(

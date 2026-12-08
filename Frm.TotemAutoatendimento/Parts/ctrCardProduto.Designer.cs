@@ -96,7 +96,7 @@
             btnSubtrair.Font = new Font("Segoe UI Semibold", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnSubtrair.HoverTextColor = Color.FromArgb(48, 49, 51);
             btnSubtrair.InfoColor = Color.FromArgb(144, 147, 153);
-            btnSubtrair.Location = new Point(293, 158);
+            btnSubtrair.Location = new Point(201, 158);
             btnSubtrair.Name = "btnSubtrair";
             btnSubtrair.PrimaryColor = Color.FromArgb(192, 0, 0);
             btnSubtrair.Size = new Size(28, 28);
@@ -115,7 +115,7 @@
             btnAdicionar.Font = new Font("Segoe UI Semibold", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnAdicionar.HoverTextColor = Color.FromArgb(48, 49, 51);
             btnAdicionar.InfoColor = Color.FromArgb(144, 147, 153);
-            btnAdicionar.Location = new Point(202, 158);
+            btnAdicionar.Location = new Point(295, 158);
             btnAdicionar.Name = "btnAdicionar";
             btnAdicionar.PrimaryColor = Color.FromArgb(192, 0, 0);
             btnAdicionar.Size = new Size(28, 28);
@@ -160,6 +160,7 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = SystemColors.Control;
             Controls.Add(btnAdicionarProd);
             Controls.Add(btnAdicionar);
             Controls.Add(btnSubtrair);

@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmTelaInicial));
             airFormInicial = new ReaLTaiizor.Forms.AirForm();
             lblSubtitulo = new ReaLTaiizor.Controls.HeaderLabel();
             lblBemVindo = new ReaLTaiizor.Controls.HeaderLabel();
@@ -128,6 +129,7 @@
             ClientSize = new Size(800, 450);
             Controls.Add(airFormInicial);
             FormBorderStyle = FormBorderStyle.None;
+            Icon = (Icon)resources.GetObject("$this.Icon");
             MaximumSize = new Size(1920, 1140);
             MinimumSize = new Size(261, 61);
             Name = "FrmTelaInicial";

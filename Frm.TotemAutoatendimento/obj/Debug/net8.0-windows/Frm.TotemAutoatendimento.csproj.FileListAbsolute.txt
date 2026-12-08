@@ -37,7 +37,6 @@ C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento
 C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\bin\Debug\net8.0-windows\Back.TotemAutoatendimento.dll
 C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\bin\Debug\net8.0-windows\Back.TotemAutoatendimento.pdb
 C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\obj\Debug\net8.0-windows\Frm.TotemAutoatendimento.csproj.AssemblyReference.cache
-C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\obj\Debug\net8.0-windows\Frm.TotemAutoatendimento.FrmTotem.resources
 C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\obj\Debug\net8.0-windows\Frm.TotemAutoatendimento.Parts.ctrCardProduto.resources
 C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\obj\Debug\net8.0-windows\Frm.TotemAutoatendimento.csproj.GenerateResource.cache
 C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\obj\Debug\net8.0-windows\Frm.TotemAutoatendimento.GeneratedMSBuildEditorConfig.editorconfig
@@ -52,7 +51,6 @@ C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento
 C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\obj\Debug\net8.0-windows\Frm.TotemAutoatendimento.genruntimeconfig.cache
 C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\obj\Debug\net8.0-windows\ref\Frm.TotemAutoatendimento.dll
 C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\obj\Debug\net8.0-windows\Frm.TotemAutoatendimento.Properties.Resources.resources
-C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\obj\Debug\net8.0-windows\Frm.TotemAutoatendimento.Forms.frmCategorias.resources
 C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\obj\Debug\net8.0-windows\Frm.TotemAutoatendimento.Forms.FrmTelaInicial.resources
 C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\obj\Debug\net8.0-windows\Frm.TotemAutoatendimento.Parts.ctrCategoria.resources
 C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\bin\Debug\net8.0-windows\img\agua-mineral.png
@@ -73,3 +71,4 @@ C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento
 C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\bin\Debug\net8.0-windows\img\batata-rustica.png
 C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\bin\Debug\net8.0-windows\img\milk-shake-chocolate.png
 C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\bin\Debug\net8.0-windows\img\torta-holandesa.png
+C:\Users\Giovanni\source\repos\tds.TotemAutoatendimento\Frm.TotemAutoatendimento\obj\Debug\net8.0-windows\Frm.TotemAutoatendimento.Forms.FrmPrincipal.resources

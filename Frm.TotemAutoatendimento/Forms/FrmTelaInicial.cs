@@ -27,11 +27,10 @@ namespace Frm.TotemAutoatendimento.Forms
 
         private void btnIniciar_Click(object sender, EventArgs e)
         {
-            frmCategorias frm = new frmCategorias();
-
-            frm.Show();
-
-            this.Hide();
+            this.Hide();                          // esconde a tela atual
+            var proxima = new FrmPrincipal();
+            proxima.ShowDialog();                 // espera a próxima fechar
+            this.Show();
         }
     }
 }
