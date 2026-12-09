@@ -52,20 +52,21 @@
             // 
             flpCategorias.AutoScroll = true;
             flpCategorias.BackColor = Color.FromArgb(230, 230, 230);
-            flpCategorias.Location = new Point(71, 110);
+            flpCategorias.Location = new Point(16, 110);
             flpCategorias.Name = "flpCategorias";
             flpCategorias.Padding = new Padding(5);
-            flpCategorias.Size = new Size(871, 95);
+            flpCategorias.Size = new Size(979, 103);
             flpCategorias.TabIndex = 0;
+            flpCategorias.WrapContents = false;
             // 
             // flpProdutos
             // 
             flpProdutos.AutoScroll = true;
             flpProdutos.BackColor = Color.FromArgb(230, 230, 230);
-            flpProdutos.Location = new Point(16, 211);
+            flpProdutos.Location = new Point(16, 219);
             flpProdutos.Name = "flpProdutos";
             flpProdutos.Padding = new Padding(10);
-            flpProdutos.Size = new Size(979, 471);
+            flpProdutos.Size = new Size(979, 463);
             flpProdutos.TabIndex = 1;
             // 
             // airFrmCategoria
@@ -152,9 +153,9 @@
             // pnlPerfumariaCategoria
             // 
             pnlPerfumariaCategoria.BackColor = Color.FromArgb(230, 230, 230);
-            pnlPerfumariaCategoria.Location = new Point(17, 110);
+            pnlPerfumariaCategoria.Location = new Point(16, 110);
             pnlPerfumariaCategoria.Name = "pnlPerfumariaCategoria";
-            pnlPerfumariaCategoria.Size = new Size(979, 95);
+            pnlPerfumariaCategoria.Size = new Size(979, 92);
             pnlPerfumariaCategoria.TabIndex = 3;
             // 
             // pnlRodape
@@ -170,6 +171,7 @@
             // 
             // btnVoltar
             // 
+            btnVoltar.BackColor = Color.FromArgb(220, 38, 38);
             btnVoltar.BorderColor = Color.FromArgb(220, 223, 230);
             btnVoltar.ButtonType = ReaLTaiizor.Util.HopeButtonType.Primary;
             btnVoltar.DangerColor = Color.FromArgb(245, 108, 108);
@@ -179,7 +181,7 @@
             btnVoltar.InfoColor = Color.FromArgb(144, 147, 153);
             btnVoltar.Location = new Point(17, 11);
             btnVoltar.Name = "btnVoltar";
-            btnVoltar.PrimaryColor = Color.White;
+            btnVoltar.PrimaryColor = Color.FromArgb(224, 224, 224);
             btnVoltar.Size = new Size(150, 25);
             btnVoltar.SuccessColor = Color.FromArgb(103, 194, 58);
             btnVoltar.TabIndex = 8;
@@ -199,7 +201,7 @@
             btnFinalizar.InfoColor = Color.FromArgb(144, 147, 153);
             btnFinalizar.Location = new Point(1163, 11);
             btnFinalizar.Name = "btnFinalizar";
-            btnFinalizar.PrimaryColor = Color.White;
+            btnFinalizar.PrimaryColor = Color.FromArgb(224, 224, 224);
             btnFinalizar.Size = new Size(150, 25);
             btnFinalizar.SuccessColor = Color.FromArgb(103, 194, 58);
             btnFinalizar.TabIndex = 7;
@@ -254,7 +256,6 @@
         private ReaLTaiizor.Controls.HeaderLabel headerLabel2;
         private ReaLTaiizor.Controls.HeaderLabel headerLabel3;
         private FlowLayoutPanel flpCarrinho;
-        private Panel pnlPerfumariaCategoria;
         private Panel panel1;
         private PictureBox pictureBox1;
         private ReaLTaiizor.Controls.HeaderLabel lblTotal;
@@ -262,5 +263,6 @@
         private ReaLTaiizor.Controls.HopeRoundButton btnVoltar;
         private ReaLTaiizor.Controls.HopeRoundButton btnFinalizar;
         private ReaLTaiizor.Controls.HeaderLabel headerLabel1;
+        private Panel pnlPerfumariaCategoria;
     }
 }

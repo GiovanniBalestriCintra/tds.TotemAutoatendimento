@@ -40,6 +40,15 @@ namespace Frm.TotemAutoatendimento.Forms
 
         private void AdicionarCategorias()
         {
+
+            // Todos
+            ctrCategoria todos = new ctrCategoria();
+            todos.IdCategoria = 5;
+            todos.NomeCategoria = "Todos";
+            todos.ImagemCategoria = Properties.Resources.catTodos;
+            todos.CategoriaSelecionada += CategoriaSelecionada;
+            flpCategorias.Controls.Add(todos);
+
             // Lanches
             ctrCategoria lanche = new ctrCategoria();
             lanche.IdCategoria = 1;
@@ -71,6 +80,7 @@ namespace Frm.TotemAutoatendimento.Forms
             sobremesa.ImagemCategoria = Properties.Resources.catSobremesa;
             sobremesa.CategoriaSelecionada += CategoriaSelecionada;
             flpCategorias.Controls.Add(sobremesa);
+
         }
 
         private void CategoriaSelecionada(object sender, EventArgs e)
@@ -84,28 +94,41 @@ namespace Frm.TotemAutoatendimento.Forms
 
         private void CarregarProdutos(int idCategoria)
         {
-            // Limpa os cards exibidos anteriormente
             flpProdutos.Controls.Clear();
 
             MySqlCommand command = new MySqlCommand();
 
-            // Busca apenas os produtos da categoria selecionada
-            command.CommandText = @"
-        SELECT Id,
-               Nome,
-               Descricao,
-               Preco,
-               Imagem
-        FROM Produtos
-        WHERE CategoriaId = @CategoriaId";
+            if (idCategoria == 5)
+            {
+                // Categoria Todos
+                command.CommandText = @"
+            SELECT
+                Id,
+                Nome,
+                Descricao,
+                Preco,
+                Imagem
+            FROM Produtos";
+            }
+            else
+            {
+                command.CommandText = @"
+            SELECT
+                Id,
+                Nome,
+                Descricao,
+                Preco,
+                Imagem
+            FROM Produtos
+            WHERE CategoriaId = @CategoriaId";
 
-            command.Parameters.AddWithValue(
-                "@CategoriaId",
-                idCategoria);
+                command.Parameters.AddWithValue(
+                    "@CategoriaId",
+                    idCategoria);
+            }
 
             using (var reader = Banco.ExecutarConsulta(command))
             {
-                // Cria um card para cada produto retornado
                 while (reader.Read())
                 {
                     ctrCardProduto card = new ctrCardProduto();
@@ -114,7 +137,6 @@ namespace Frm.TotemAutoatendimento.Forms
                     card.Descricao = reader["Descricao"].ToString();
                     card.Preco = Convert.ToDecimal(reader["Preco"]);
 
-                    // Guarda o produto no card para usar no carrinho
                     card.Produto = new Produto
                     {
                         IdProduto = Convert.ToInt32(reader["Id"]),
@@ -123,30 +145,25 @@ namespace Frm.TotemAutoatendimento.Forms
                         Imagem = reader["Imagem"].ToString()
                     };
 
-                    // Avisa o form quando o cliente clicar em adicionar
                     card.ProdutoAdicionado += Card_ProdutoAdicionado;
 
-                    // Monta o caminho da imagem salvo no banco
-                    string caminhoImagem =
-                        reader["Imagem"].ToString();
+                    string caminhoImagem = reader["Imagem"].ToString();
 
-                    string caminhoCompleto =
-                        Path.Combine(
-                            Application.StartupPath,
-                            caminhoImagem);
+                    string caminhoCompleto = Path.Combine(
+                        Application.StartupPath,
+                        caminhoImagem);
 
-                    // Carrega a imagem somente se ela existir
                     if (File.Exists(caminhoCompleto))
                     {
                         card.ImagemProduto =
                             Image.FromFile(caminhoCompleto);
                     }
 
-                    // Adiciona o card na área de produtos
                     flpProdutos.Controls.Add(card);
                 }
             }
         }
+
 
         private void Card_ProdutoAdicionado(object sender, EventArgs e)
         {

@@ -130,6 +130,9 @@
   <data name="catSobremesa" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\img\catSobremesa.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="catTodos" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\img\catTodos.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="icoCancel" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\img\icoCancel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>

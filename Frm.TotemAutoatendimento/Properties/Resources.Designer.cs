@@ -103,6 +103,16 @@ namespace Frm.TotemAutoatendimento.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap catTodos {
+            get {
+                object obj = ResourceManager.GetObject("catTodos", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap icoCancel {
             get {
                 object obj = ResourceManager.GetObject("icoCancel", resourceCulture);
