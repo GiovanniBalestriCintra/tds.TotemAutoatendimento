@@ -214,7 +214,7 @@
             lblTotal.BackColor = Color.Transparent;
             lblTotal.Font = new Font("Segoe UI Semibold", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblTotal.ForeColor = Color.White;
-            lblTotal.Location = new Point(716, 0);
+            lblTotal.Location = new Point(795, 3);
             lblTotal.Name = "lblTotal";
             lblTotal.Size = new Size(362, 40);
             lblTotal.TabIndex = 6;
