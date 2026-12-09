@@ -148,49 +148,74 @@ namespace Back.TotemAutoatendimento.Data
                 {
                     conexao.Open();
 
-                    // Se algo falhar antes do Commit, a transação é desfeita sozinha
                     using (var transacao = conexao.BeginTransaction())
                     {
                         int idPedido;
 
-                        // Insere o pedido e recupera o Id gerado
+                        // Salva o pedido
                         using (var cmdPedido = new MySqlCommand(@"
-                    INSERT INTO Pedidos (DataPedido, Total)
-                    VALUES (@DataPedido, @Total);
-                    SELECT LAST_INSERT_ID();", conexao, transacao))
-                        {
-                            cmdPedido.Parameters.AddWithValue("@DataPedido", DateTime.Now);
-                            cmdPedido.Parameters.AddWithValue("@Total", total);
+                    INSERT INTO Pedidos (ValorTotal)
+                    VALUES (@ValorTotal);
 
-                            idPedido = Convert.ToInt32(cmdPedido.ExecuteScalar());
+                    SELECT LAST_INSERT_ID();",
+                            conexao,
+                            transacao))
+                        {
+                            cmdPedido.Parameters.AddWithValue(
+                                "@ValorTotal",
+                                total);
+
+                            idPedido = Convert.ToInt32(
+                                cmdPedido.ExecuteScalar());
                         }
 
-                        // Insere cada item do carrinho ligado ao pedido
+                        // Salva os itens do carrinho
                         foreach (ItemCarrinho item in itens)
                         {
                             using (var cmdItem = new MySqlCommand(@"
                         INSERT INTO ItensPedido
-                            (PedidoId, ProdutoId, Quantidade, PrecoUnitario)
+                        (
+                            PedidoId,
+                            ProdutoId,
+                            Quantidade,
+                            PrecoUnitario
+                        )
                         VALUES
-                            (@PedidoId, @ProdutoId, @Quantidade, @PrecoUnitario);",
-                                conexao, transacao))
+                        (
+                            @PedidoId,
+                            @ProdutoId,
+                            @Quantidade,
+                            @PrecoUnitario
+                        );",
+                                conexao,
+                                transacao))
                             {
-                                cmdItem.Parameters.AddWithValue("@PedidoId", idPedido);
-                                cmdItem.Parameters.AddWithValue("@ProdutoId", item.Produto.IdProduto);
-                                cmdItem.Parameters.AddWithValue("@Quantidade", item.Quantidade);
-                                cmdItem.Parameters.AddWithValue("@PrecoUnitario", item.Produto.Preco);
+                                cmdItem.Parameters.AddWithValue(
+                                    "@PedidoId",
+                                    idPedido);
+
+                                cmdItem.Parameters.AddWithValue(
+                                    "@ProdutoId",
+                                    item.Produto.IdProduto);
+
+                                cmdItem.Parameters.AddWithValue(
+                                    "@Quantidade",
+                                    item.Quantidade);
+
+                                cmdItem.Parameters.AddWithValue(
+                                    "@PrecoUnitario",
+                                    item.Produto.Preco);
 
                                 cmdItem.ExecuteNonQuery();
                             }
                         }
 
-                        // Confirma tudo de uma vez
                         transacao.Commit();
 
                         return idPedido;
                     }
                 }
-                catch (MySqlException ex)
+                catch (Exception ex)
                 {
                     Console.WriteLine($"Erro ao salvar pedido: {ex.Message}");
                     return -1;
@@ -198,5 +223,6 @@ namespace Back.TotemAutoatendimento.Data
             }
         }
 
-    }
-}
+
+    } // Classe
+} // Namespace

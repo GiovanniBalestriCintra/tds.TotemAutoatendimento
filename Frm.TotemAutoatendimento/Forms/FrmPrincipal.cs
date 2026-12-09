@@ -251,28 +251,28 @@ namespace Frm.TotemAutoatendimento.Forms
 
         private void btnFinalizar_Click(object sender, EventArgs e)
         {
-            // Não deixa finalizar com o carrinho vazio
-            if (_carrinho.Count == 0)
+            try
             {
-                MessageBox.Show("Adicione pelo menos um item ao carrinho.");
-                return;
+                decimal total = _carrinho.Sum(i => i.SubTotal);
+
+                int idPedido = Banco.SalvarPedido(_carrinho, total);
+
+                if (idPedido <= 0)
+                {
+                    MessageBox.Show("Erro ao salvar pedido.");
+                    return;
+                }
+
+                MessageBox.Show(
+                    $"Pedido nº {idPedido} realizado com sucesso!");
+
+                _carrinho.Clear();
+                AtualizarCarrinho();
             }
-
-            decimal total = _carrinho.Sum(i => i.SubTotal);
-
-            int idPedido = Banco.SalvarPedido(_carrinho, total);
-
-            if (idPedido <= 0)
+            catch (Exception ex)
             {
-                MessageBox.Show("Não foi possível salvar o pedido. Tente novamente.");
-                return;
+                MessageBox.Show(ex.Message);
             }
-
-            MessageBox.Show($"Pedido nº {idPedido} realizado com sucesso!");
-
-            // Limpa o carrinho para o próximo cliente
-            _carrinho.Clear();
-            AtualizarCarrinho();
         }
 
     }
