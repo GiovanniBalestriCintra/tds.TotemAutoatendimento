@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Frm.TotemAutoatendimento")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0f99b6becdc323b5879136d4470723deabe23973")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ba8b2929b56733a0fdc423e5e16e1872cda308c9")]
 [assembly: System.Reflection.AssemblyProductAttribute("Frm.TotemAutoatendimento")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Frm.TotemAutoatendimento")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

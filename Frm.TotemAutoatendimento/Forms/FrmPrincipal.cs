@@ -20,6 +20,7 @@ namespace Frm.TotemAutoatendimento.Forms
         public FrmPrincipal()
         {
             InitializeComponent();
+
         }
 
         private void frmCategorias_Load(object sender, EventArgs e)
@@ -227,6 +228,8 @@ namespace Frm.TotemAutoatendimento.Forms
             }
 
             lblTotal.Text = $"Total: R$ {total:N2}";
+
+            btnFinalizar.Enabled = _carrinho.Count > 0;
         }
 
 
@@ -270,27 +273,63 @@ namespace Frm.TotemAutoatendimento.Forms
         {
             try
             {
+                // Valida se existe item no carrinho
+                if (_carrinho.Count == 0)
+                {
+                    MessageBox.Show(
+                        "Adicione pelo menos um produto ao carrinho.",
+                        "Carrinho vazio",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning);
+
+                    return;
+                }
+
                 decimal total = _carrinho.Sum(i => i.SubTotal);
+
+                // Valida o valor total
+                if (total <= 0)
+                {
+                    MessageBox.Show(
+                        "O total do pedido é inválido.",
+                        "Validação",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning);
+
+                    return;
+                }
 
                 int idPedido = Banco.SalvarPedido(_carrinho, total);
 
                 if (idPedido <= 0)
                 {
-                    MessageBox.Show("Erro ao salvar pedido.");
+                    MessageBox.Show(
+                        "Erro ao salvar pedido.",
+                        "Erro",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
+
                     return;
                 }
 
                 MessageBox.Show(
-                    $"Pedido nº {idPedido} realizado com sucesso!");
+                    $"Pedido nº {idPedido} realizado com sucesso!",
+                    "Sucesso",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
 
                 _carrinho.Clear();
                 AtualizarCarrinho();
             }
             catch (Exception ex)
             {
-                MessageBox.Show(ex.Message);
+                MessageBox.Show(
+                    ex.Message,
+                    "Erro",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
 
-    }
-}
+    } // Classe
+} //Namespace

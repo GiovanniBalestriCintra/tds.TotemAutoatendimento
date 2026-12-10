@@ -195,10 +195,10 @@
             btnFinalizar.BorderColor = Color.FromArgb(220, 223, 230);
             btnFinalizar.ButtonType = ReaLTaiizor.Util.HopeButtonType.Primary;
             btnFinalizar.DangerColor = Color.FromArgb(245, 108, 108);
-            btnFinalizar.DefaultColor = Color.FromArgb(255, 255, 255);
+            btnFinalizar.DefaultColor = Color.White;
             btnFinalizar.Font = new Font("Segoe UI", 12F);
             btnFinalizar.HoverTextColor = Color.FromArgb(48, 49, 51);
-            btnFinalizar.InfoColor = Color.FromArgb(144, 147, 153);
+            btnFinalizar.InfoColor = Color.FromArgb(128, 255, 128);
             btnFinalizar.Location = new Point(1163, 11);
             btnFinalizar.Name = "btnFinalizar";
             btnFinalizar.PrimaryColor = Color.FromArgb(224, 224, 224);
@@ -215,7 +215,7 @@
             lblTotal.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             lblTotal.BackColor = Color.Transparent;
             lblTotal.Font = new Font("Segoe UI Semibold", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblTotal.ForeColor = Color.White;
+            lblTotal.ForeColor = Color.Gold;
             lblTotal.Location = new Point(795, 3);
             lblTotal.Name = "lblTotal";
             lblTotal.Size = new Size(362, 40);
